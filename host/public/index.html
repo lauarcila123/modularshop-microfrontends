@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ModularShop — Host</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primeicons@7.0.0/primeicons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primeng@17.18.0/resources/primeng.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primeng@17.18.0/resources/themes/lara-light-indigo/theme.css">
+  <style>
+    body{font-family:system-ui,sans-serif;background:#f4f5f9;color:#1a1c25;margin:0}
+    .top{background:#fff;border-bottom:1px solid #e4e5ee;padding:16px 28px;display:flex;align-items:center;gap:12px}
+    .top .m{width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#6d5efc,#9d8bff)}
+    .top h1{font-size:18px;margin:0}
+    .top .tag{font-size:12px;color:#63677a;margin-left:auto}
+    .layout{max-width:1100px;margin:0 auto;padding:24px 28px;display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start}
+    .panel h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#63677a;margin:0 0 12px}
+    .fallback{border:1px dashed #cdd0dd;border-radius:12px;padding:20px;color:#8a8fa3;font-size:14px;background:#fff}
+    @media(max-width:800px){.layout{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="m"></div>
+    <h1>ModularShop</h1>
+    <span class="tag">host :3000 · catalog :3001 · cart :3002</span>
+  </div>
+  <div class="layout">
+    <div class="panel">
+      <h3>Catálogo — servido por remote-catalog</h3>
+      <div id="catalog-slot"><div class="fallback">Cargando catálogo…</div></div>
+    </div>
+    <div class="panel">
+      <h3>Carrito — servido por remote-cart</h3>
+      <div id="cart-slot"><div class="fallback">Cargando carrito…</div></div>
+    </div>
+  </div>
+</body>
+</html>
